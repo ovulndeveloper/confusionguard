@@ -10,7 +10,7 @@
 
 Most scanners look for known CVEs. ConfusionGuard checks the **names** — because
 a dependency you think is `axios` but is actually `axois` is a supply-chain
-compromise waiting to happen.
+compromise waiting to happens.
 
 ![ConfusionGuard demo scan](assets/demo.png)
 
